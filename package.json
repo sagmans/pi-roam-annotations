@@ -1,6 +1,7 @@
 {
 	"name": "sagmans-pi-roam-annotations",
-	"version": "0.1.0",
+	"version": "0.1.1",
+	"private": true,
 	"description": "Select text in an assistant response to attach inline notes and send them together with your next prompt.",
 	"license": "MIT-NC",
 	"files": [
@@ -42,6 +43,6 @@
 	},
 	"scripts": {
 		"format": "biome check --write .",
-		"check": "tsc -p . && biome check --error-on-warnings . && pi-roam plugin check ."
+		"check": "tsc -p . && biome check --error-on-warnings . && pi-roam plugin check . && node scripts/check-release.mjs"
 	}
 }

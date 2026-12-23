@@ -1,0 +1,4 @@
+ccn=19
+ccn_reason=The existing annotation store parser predates the shared complexity gate; keep below this ceiling and split it before raising the limit.
+length=169
+length_reason=The existing annotation tray and selection popup components predate the shared complexity gate; keep below this ceiling and split them before raising the limit.

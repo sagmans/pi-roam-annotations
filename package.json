@@ -3,6 +3,20 @@
 	"version": "0.1.0",
 	"description": "Select text in an assistant response to attach inline notes and send them together with your next prompt.",
 	"license": "MIT-NC",
+	"files": [
+		"plugin.json",
+		"plugin.ts",
+		"web.tsx",
+		"messages.ts",
+		"annotations-store.ts",
+		"annotation-tray.tsx",
+		"selection-popup.tsx",
+		"annotations.module.css",
+		"README.md",
+		"CHANGELOG.md",
+		"SECURITY.md",
+		"LICENSE"
+	],
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/sagmans/pi-roam-annotations.git"
